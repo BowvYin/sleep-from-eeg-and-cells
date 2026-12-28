@@ -1,0 +1,19 @@
+# Only the code, data, docs, tests and reference results enter the build context.
+**
+!Dockerfile
+!requirements-docker.txt
+!LICENSE
+!README.md
+!demo.py
+!pyproject.toml
+!sleep_states/
+!sleep_states/*.py
+!tests/
+!tests/*.py
+!data/
+!data/README.md
+!data/mouse[1-5].npz
+!docs/
+!docs/*.md
+!results/
+!results/results.json
